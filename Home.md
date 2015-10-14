@@ -1,3 +1,3 @@
-Welcome to the rensyu wiki!
+# Welcome to the rensyu wiki!
 
 hahaha
